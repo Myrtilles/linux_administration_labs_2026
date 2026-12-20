@@ -1,0 +1,5 @@
+[Unit]
+Description=FTP Backup
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/backup.sh /etc/ssh 127.0.0.0 255.255.255.248
