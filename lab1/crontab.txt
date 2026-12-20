@@ -1,0 +1,1 @@
+0 * * * * /usr/local/bin/backup.sh /etc/ssh 127.0.0.0/29 >> /var/log/backup.log 2>&1
